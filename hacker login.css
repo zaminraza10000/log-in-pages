@@ -1,0 +1,83 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(circle at end, #000 0%, #001f1f 100%); */
+    color: #00ff99;
+    background-color: black;
+}
+.main{
+    width: 360px;
+    height: 340px;
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid #00ff99;
+    box-shadow: 0px 0px 30px #00ff99;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    backdrop-filter: blur(15px);
+}
+.main .head h3{
+    font-size: 35px;
+    text-transform: capitalize;
+    text-shadow: 0px 0px 10px #00ff99;
+}
+.main .content input{
+    width: 290px;
+    height: 40px;
+    padding: 10px;
+    /* border: none; */
+    border-radius: 5px;
+    text-transform: capitalize;
+    background: transparent;
+    border: 1px solid #00ff99;
+    color: #00cc77;
+}
+.main .content input::placeholder{
+    font-family: 'Courier New', Courier, monospace;
+    color: #00ff99;
+}
+.main .content .two{
+    margin-top: 15px;
+}
+.main .btn button{
+    width: 295px;
+    height: 35px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background: #00ff99;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.main .other a{
+    text-transform: capitalize;
+    color: #00ff99;
+    word-spacing: 5px;
+    text-decoration: none;
+}
+.main .other{
+    margin-top: 20px;
+}
+.main .content input:focus{
+    box-shadow: 0px 0px 23px #00ff99;
+}
+.btn button:hover{
+    background: #00cc88;
+    box-shadow: 0px 0px 20px #00ff99;
+    overflow: hidden;
+}
+.main .other a:hover{
+    text-decoration: underline;
+}
+#myVideo{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    opacity: 0.5;
+}
